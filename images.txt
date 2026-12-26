@@ -109,4 +109,5 @@
 #node:lts-alpine
 #ghcr.io/pkuhpc/scow-pku/web:master
 #codercom/code-server:4.145.2-39
---platform=linux/arm64/v8 openeuler/openeuler:24.03-lts-sp4
+#--platform=linux/arm64/v8 openeuler/openeuler:24.03-lts-sp4
+--platform=linux/arm64/v8 calico/node:release-v3.32
